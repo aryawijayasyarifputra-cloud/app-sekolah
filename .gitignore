@@ -1,0 +1,17 @@
+﻿# Flutter
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.dart_tool/
+.idea/
+*.iml
+ios/Pods/
+.gradle/
+
+# PHP / general
+vendor/
+.env
+*.log
+node_modules/
